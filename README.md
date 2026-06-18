@@ -31,7 +31,7 @@ Manage rental orders and their contents.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/ArnauEncina/booqable-mcp-server.git
+   git clone https://github.com/Themetralla3000/booqable-mcp-server.git
    cd booqable-mcp-server
    ```
 2. Install dependencies:
